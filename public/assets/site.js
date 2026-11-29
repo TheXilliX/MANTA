@@ -82,7 +82,7 @@
       slide.removeAttribute('data-slide-held');
       slide.style.removeProperty('--slide-progress');
     });
-    slide.setAttribute('aria-label', 'Двигай, чтобы открыть разделы курса');
+    slide.setAttribute('aria-label', 'Начать — сдвинь, чтобы открыть разделы курса');
     slide.setAttribute('data-slide-ready', '');
   }
 
