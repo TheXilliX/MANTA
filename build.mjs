@@ -51,9 +51,9 @@ function home() {
     '<div class="dither-container" aria-hidden="true"><canvas class="dither-canvas"></canvas></div>' +
     '<section class="hero-copy frame">' +
     '<h1><span class="hero-lead">Лиды из</span> <span lang="en">Threads</span></h1>' +
-    '<div class="hero-action"><a class="primary-button slide-commit" href="' + courseLink('./') + '" aria-label="Открыть разделы курса" draggable="false">' +
+    '<div class="hero-action"><a class="primary-button slide-commit" href="' + courseLink('./') + '" aria-label="Начать — открыть разделы курса" draggable="false">' +
     '<span class="slide-commit__fallback">Начать</span>' +
-    '<span class="slide-commit__label" aria-hidden="true">Двигай</span>' +
+    '<span class="slide-commit__label" aria-hidden="true">Начать</span>' +
     '<span class="slide-commit__handle" aria-hidden="true">' + slideArrow + '</span>' +
     '<span class="slide-commit__done" aria-hidden="true">' + slideCheck + 'Открываем</span>' +
     '</a></div>' +
